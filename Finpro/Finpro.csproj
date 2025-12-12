@@ -46,11 +46,23 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AssistersListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AssistersListForm.Designer.cs">
+      <DependentUpon>AssistersListForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="Backstory.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Backstory.Designer.cs">
       <DependentUpon>Backstory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FixtureListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FixtureListForm.Designer.cs">
+      <DependentUpon>FixtureListForm.cs</DependentUpon>
     </Compile>
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
@@ -64,6 +76,18 @@
     <Compile Include="Form2.Designer.cs">
       <DependentUpon>Form2.cs</DependentUpon>
     </Compile>
+    <Compile Include="GoalscorerListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GoalscorerListForm.Designer.cs">
+      <DependentUpon>GoalscorerListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LeagueTableForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LeagueTableForm.Designer.cs">
+      <DependentUpon>LeagueTableForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="MainMenu.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -71,6 +95,18 @@
       <DependentUpon>MainMenu.cs</DependentUpon>
     </Compile>
     <Compile Include="MainMenuForm.cs" />
+    <Compile Include="MainScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainScreen.Designer.cs">
+      <DependentUpon>MainScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MatchResultForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MatchResultForm.Designer.cs">
+      <DependentUpon>MatchResultForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="MatchSimulation.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -85,8 +121,17 @@
     <Compile Include="StartForm.Designer.cs">
       <DependentUpon>StartForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="TeamOverviewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TeamOverviewForm.Designer.cs">
+      <DependentUpon>TeamOverviewForm.cs</DependentUpon>
+    </Compile>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainScreen.resx">
+      <DependentUpon>MainScreen.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
@@ -98,6 +143,9 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
+    <EmbeddedResource Include="StartForm.resx">
+      <DependentUpon>StartForm.cs</DependentUpon>
+    </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>

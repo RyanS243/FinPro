@@ -21,11 +21,11 @@ namespace FootballTransferApp
 
             Label backstoryLabel = new Label
             {
-                Text = "Welcome to Kingston FC!\n\n" +
-                       "The club is looking to rebuild after last season.\n" +
-                       "Your mission is to scout the best players and strengthen the squad.\n" +
-                       "Use your budget wisely, and be strategic in your transfers.\n\n" +
-                       "Good luck!",
+                Text = "Welcome to Kingston FC.\n\n" +
+                       "You are inheriting a team about to start a dynasty of football.\n" +
+                       "However, despite the recent signings of Pogba and De Ligt, the loss of Andre Viera Almeida is a huge loss.\n" +
+                       "Can you be the one to start the dynasty, or will you stop it from becoming reality.\n\n" +
+                       "Make the right Transfers. Sign the right players. Make history.",
                 Font = new Font("Arial", 14, FontStyle.Italic),
                 TextAlign = ContentAlignment.MiddleCenter,
                 Dock = DockStyle.Top,
