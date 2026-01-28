@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Drawing;
+using System.Configuration;
 using System.IO;
 using System.Windows.Forms;
 
@@ -8,6 +9,7 @@ namespace FootballTransferApp
     public partial class StartForm : Form
     {
         private const string saveFile = "savegame.xml";
+        string connectionString = ConfigurationManager.ConnectionStrings["Database"].ConnectionString;
 
         public StartForm()
         {

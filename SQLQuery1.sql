@@ -1,9 +1,11 @@
-﻿CREATE TABLE Player
+
+ CREATE TABLE Player
 (
     PlayerName VARCHAR (50) PRIMARY KEY,
     PlayerAge INT,
     PlayerRating INT
 );
+
 
 CREATE TABLE Teams
 (
@@ -27,6 +29,22 @@ Create Table Position
     PlayerPosition VARCHAR (3),
     FOREIGN KEY (PlayerName) REFERENCES Player (PlayerName)
 )
+
+--CREATE TABLE PlayerValue
+--(
+--    PlayerName VARCHAR (50),
+--    MarketValue INT,
+--    PRIMARY KEY (PlayerName, MarketValue),
+--    FOREIGN KEY (PlayerName) REFERENCES Player (PlayerName)
+--);
+
+--Create Table Position
+--(
+--    PlayerName VARCHAR (50),
+--    PlayerPosition VARCHAR (3),
+--    FOREIGN KEY (PlayerName) REFERENCES Player (PlayerName)
+--)
+
 
 
 
@@ -609,6 +627,7 @@ INSERT INTO Position VALUES ('Alfie Hall', 'GK');
 INSERT INTO Position VALUES ('Emiliano Martinez', 'GK');
 
 
+
 --INSERT INTO Player VALUES ('Liam Cartwright', 22, 87);
 --INSERT INTO Player VALUES ('Ezekiel Mensah', 24, 86);
 --INSERT INTO Player VALUES ('Carlos Mendieta', 25, 88);
@@ -628,4 +647,26 @@ INSERT INTO Position VALUES ('Emiliano Martinez', 'GK');
 --INSERT INTO PlayerValue VALUES ('Felix Morgenstern', 100000000);
 
 --Delete all filler players when all other players are added
+
+
+INSERT INTO Player VALUES ('Liam Cartwright', 22, 87);
+INSERT INTO Player VALUES ('Ezekiel Mensah', 24, 86);
+INSERT INTO Player VALUES ('Carlos Mendieta', 25, 88);
+INSERT INTO Player VALUES ('Dmitri Volkov', 23, 89);
+INSERT INTO Player VALUES ('Tariq Al-Fahad', 21, 85);
+INSERT INTO Player VALUES ('Noah Bianchi', 26, 90);
+INSERT INTO Player VALUES ('Felix Morgenstern', 22, 88);
+
+
+
+INSERT INTO PlayerValue VALUES ('Liam Cartwright', 85000000);
+INSERT INTO PlayerValue VALUES ('Ezekiel Mensah', 80000000);
+INSERT INTO PlayerValue VALUES ('Carlos Mendieta', 95000000);
+INSERT INTO PlayerValue VALUES ('Dmitri Volkov', 110000000);
+INSERT INTO PlayerValue VALUES ('Tariq Al-Fahad', 75000000);
+INSERT INTO PlayerValue VALUES ('Noah Bianchi', 120000000);
+INSERT INTO PlayerValue VALUES ('Felix Morgenstern', 100000000);
+
+
+
 

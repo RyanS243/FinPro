@@ -6,14 +6,13 @@ using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
 using System.Threading;
+using System.Configuration;
 
 namespace Finpro
 {
     public partial class MatchSimulation : Form
     {
-        private string connectionString =
-            @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=""C:\Users\Ryan\Documents\Visual Studio 2022\My Projects\Finpro\Database.mdf"";Integrated Security=True;Connect Timeout=30;";
-
+        string connectionString = ConfigurationManager.ConnectionStrings["Database"].ConnectionString;
         private int currentMatchWeek;
         private int currentFixtureId;
         private string currentSeasonHalf;
@@ -885,6 +884,7 @@ namespace Finpro
             if (teamRank == 1)
             {
                 increasePercentage += 0.08m; // 8% for being top assister
+
             }
 
             // Calculate new value (capped at 200% increase maximum)

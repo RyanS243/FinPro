@@ -1,15 +1,16 @@
 ﻿using Finpro;
 using System;
 using System.Collections.Generic;
+using System.Configuration;
 using System.Data.SqlClient;
 using System.Drawing;
 using System.Windows.Forms;
 
 namespace FootballTransferApp
-{
+{ 
     public partial class MainForm : Form
     {
-        private string connectionString;
+        string connectionString = ConfigurationManager.ConnectionStrings["Database"].ConnectionString;
         private List<Player> randomPlayers = new List<Player>();
         private List<Player> kingstonFCPlayers = new List<Player>();
         private Player selectedPlayer;
@@ -39,8 +40,8 @@ namespace FootballTransferApp
             UpdateBudgetDisplay();
 
             this.OfferButton.Click += OfferButton_Click;
+            TransferSuccessLabel.Hide();
             InitializePlayerSelection();
-            InitializeDatabaseConnection();
             GetRandomPlayers();
             GetKingstonFCPlayers();
             DisplayPlayers();
@@ -83,10 +84,6 @@ namespace FootballTransferApp
             ClearSelection();
         }
 
-        private void InitializeDatabaseConnection()
-        {
-            connectionString = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=""C:\Users\Ryan\Documents\Visual Studio 2022\My Projects\Finpro\Database.mdf"";Integrated Security=True;Connect Timeout=30;";
-        }
 
         private void GetRandomPlayers()
         {
@@ -294,10 +291,9 @@ namespace FootballTransferApp
             Player exchangedPlayer = GetRandomKingstonFCPlayer();
             ExecuteTransfer(selectedPlayer, exchangedPlayer);
 
-            // SIMPLE SUCCESS MESSAGE (requested)
-            selectedPlayerLabel.Text = "Transfer Successful: " + selectedPlayer.Name +
+            TransferSuccessLabel.Show();
+            TransferSuccessLabel.Text = "Transfer Successful: " + selectedPlayer.Name +
                                        " bought for €" + offeredFee.ToString("N0");
-            selectedPlayerLabel.ForeColor = Color.Green;
 
             GetKingstonFCPlayers();
             GetRandomPlayers();
@@ -411,16 +407,18 @@ namespace FootballTransferApp
             public int AttemptsRemaining { get; set; }
         }
 
-        private void QuitButton_Click(object sender, EventArgs e)
+        private void QuitButton_Click_1(object sender, EventArgs e)
         {
             Application.Exit();
         }
 
-        private void MainScreenButton_Click(object sender, EventArgs e)
+        private void ContinueButton_Click(object sender, EventArgs e)
         {
             MainScreen mainscreen = new MainScreen();
             mainscreen.Show();
             this.Hide();
         }
+
+
     }
 }

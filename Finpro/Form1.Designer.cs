@@ -51,7 +51,8 @@
             this.selectedPlayerLabel = new System.Windows.Forms.Label();
             this.budgetLabel = new System.Windows.Forms.Label();
             this.QuitButton = new System.Windows.Forms.Button();
-            this.MainScreenButton = new System.Windows.Forms.Button();
+            this.ContinueButton = new System.Windows.Forms.Button();
+            this.TransferSuccessLabel = new System.Windows.Forms.Label();
             this.player1GroupBox.SuspendLayout();
             this.player2GroupBox.SuspendLayout();
             this.player3GroupBox.SuspendLayout();
@@ -64,9 +65,9 @@
             this.player1GroupBox.Controls.Add(this.player1TeamLabel);
             this.player1GroupBox.Controls.Add(this.player1RatingLabel);
             this.player1GroupBox.Controls.Add(this.player1AgeLabel);
-            this.player1GroupBox.Location = new System.Drawing.Point(204, 67);
+            this.player1GroupBox.Location = new System.Drawing.Point(81, 42);
             this.player1GroupBox.Name = "player1GroupBox";
-            this.player1GroupBox.Size = new System.Drawing.Size(204, 250);
+            this.player1GroupBox.Size = new System.Drawing.Size(200, 240);
             this.player1GroupBox.TabIndex = 0;
             this.player1GroupBox.TabStop = false;
             this.player1GroupBox.Text = "groupBox1";
@@ -113,9 +114,9 @@
             this.player2GroupBox.Controls.Add(this.player2TeamLabel);
             this.player2GroupBox.Controls.Add(this.player2RatingLabel);
             this.player2GroupBox.Controls.Add(this.player2AgeLabel);
-            this.player2GroupBox.Location = new System.Drawing.Point(539, 67);
+            this.player2GroupBox.Location = new System.Drawing.Point(369, 14);
             this.player2GroupBox.Name = "player2GroupBox";
-            this.player2GroupBox.Size = new System.Drawing.Size(201, 250);
+            this.player2GroupBox.Size = new System.Drawing.Size(182, 254);
             this.player2GroupBox.TabIndex = 1;
             this.player2GroupBox.TabStop = false;
             this.player2GroupBox.Text = "groupBox1";
@@ -162,9 +163,9 @@
             this.player3GroupBox.Controls.Add(this.player3TeamLabel);
             this.player3GroupBox.Controls.Add(this.player3RatingLabel);
             this.player3GroupBox.Controls.Add(this.player3AgeLabel);
-            this.player3GroupBox.Location = new System.Drawing.Point(918, 67);
+            this.player3GroupBox.Location = new System.Drawing.Point(685, 14);
             this.player3GroupBox.Name = "player3GroupBox";
-            this.player3GroupBox.Size = new System.Drawing.Size(190, 250);
+            this.player3GroupBox.Size = new System.Drawing.Size(174, 254);
             this.player3GroupBox.TabIndex = 2;
             this.player3GroupBox.TabStop = false;
             this.player3GroupBox.Text = "groupBox1";
@@ -207,7 +208,7 @@
             // 
             // Player1SelectButton
             // 
-            this.Player1SelectButton.Location = new System.Drawing.Point(222, 346);
+            this.Player1SelectButton.Location = new System.Drawing.Point(110, 288);
             this.Player1SelectButton.Name = "Player1SelectButton";
             this.Player1SelectButton.Size = new System.Drawing.Size(162, 39);
             this.Player1SelectButton.TabIndex = 3;
@@ -216,7 +217,7 @@
             // 
             // Player2SelectButton
             // 
-            this.Player2SelectButton.Location = new System.Drawing.Point(561, 346);
+            this.Player2SelectButton.Location = new System.Drawing.Point(379, 288);
             this.Player2SelectButton.Name = "Player2SelectButton";
             this.Player2SelectButton.Size = new System.Drawing.Size(172, 39);
             this.Player2SelectButton.TabIndex = 4;
@@ -225,7 +226,7 @@
             // 
             // Player3SelectButton
             // 
-            this.Player3SelectButton.Location = new System.Drawing.Point(938, 346);
+            this.Player3SelectButton.Location = new System.Drawing.Point(694, 288);
             this.Player3SelectButton.Name = "Player3SelectButton";
             this.Player3SelectButton.Size = new System.Drawing.Size(145, 39);
             this.Player3SelectButton.TabIndex = 5;
@@ -234,7 +235,7 @@
             // 
             // OfferButton
             // 
-            this.OfferButton.Location = new System.Drawing.Point(539, 547);
+            this.OfferButton.Location = new System.Drawing.Point(544, 467);
             this.OfferButton.Name = "OfferButton";
             this.OfferButton.Size = new System.Drawing.Size(163, 44);
             this.OfferButton.TabIndex = 6;
@@ -243,60 +244,67 @@
             // 
             // transferFeeNumericUpDown
             // 
-            this.transferFeeNumericUpDown.Location = new System.Drawing.Point(504, 472);
+            this.transferFeeNumericUpDown.Location = new System.Drawing.Point(369, 483);
             this.transferFeeNumericUpDown.Name = "transferFeeNumericUpDown";
-            this.transferFeeNumericUpDown.Size = new System.Drawing.Size(211, 20);
+            this.transferFeeNumericUpDown.Size = new System.Drawing.Size(106, 20);
             this.transferFeeNumericUpDown.TabIndex = 7;
             // 
             // selectedPlayerLabel
             // 
-            this.selectedPlayerLabel.Location = new System.Drawing.Point(238, 547);
-            this.selectedPlayerLabel.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.selectedPlayerLabel.AutoSize = true;
+            this.selectedPlayerLabel.Location = new System.Drawing.Point(346, 379);
             this.selectedPlayerLabel.Name = "selectedPlayerLabel";
-            this.selectedPlayerLabel.Size = new System.Drawing.Size(197, 29);
+            this.selectedPlayerLabel.Size = new System.Drawing.Size(35, 13);
             this.selectedPlayerLabel.TabIndex = 8;
             this.selectedPlayerLabel.Text = "label1";
-            this.selectedPlayerLabel.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // budgetLabel
             // 
-            this.budgetLabel.Location = new System.Drawing.Point(754, 448);
+            this.budgetLabel.AutoSize = true;
+            this.budgetLabel.Location = new System.Drawing.Point(78, 490);
             this.budgetLabel.Name = "budgetLabel";
-            this.budgetLabel.Size = new System.Drawing.Size(141, 64);
+            this.budgetLabel.Size = new System.Drawing.Size(35, 13);
             this.budgetLabel.TabIndex = 9;
             this.budgetLabel.Text = "label1";
-            this.budgetLabel.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // QuitButton
             // 
-            this.QuitButton.Location = new System.Drawing.Point(881, 547);
+            this.QuitButton.Location = new System.Drawing.Point(745, 450);
             this.QuitButton.Name = "QuitButton";
-            this.QuitButton.Size = new System.Drawing.Size(152, 82);
+            this.QuitButton.Size = new System.Drawing.Size(152, 60);
             this.QuitButton.TabIndex = 10;
             this.QuitButton.Text = "Quit";
             this.QuitButton.UseVisualStyleBackColor = true;
-            this.QuitButton.Click += new System.EventHandler(this.QuitButton_Click);
+            this.QuitButton.Click += new System.EventHandler(this.QuitButton_Click_1);
             // 
-            // MainScreenButton
+            // ContinueButton
             // 
-            this.MainScreenButton.Location = new System.Drawing.Point(33, 518);
-            this.MainScreenButton.Name = "MainScreenButton";
-            this.MainScreenButton.Size = new System.Drawing.Size(155, 87);
-            this.MainScreenButton.TabIndex = 11;
-            this.MainScreenButton.Text = "Continue";
-            this.MainScreenButton.UseVisualStyleBackColor = true;
-            this.MainScreenButton.Click += new System.EventHandler(this.MainScreenButton_Click);
+            this.ContinueButton.Location = new System.Drawing.Point(12, 359);
+            this.ContinueButton.Name = "ContinueButton";
+            this.ContinueButton.Size = new System.Drawing.Size(92, 52);
+            this.ContinueButton.TabIndex = 11;
+            this.ContinueButton.Text = "Continue";
+            this.ContinueButton.UseVisualStyleBackColor = true;
+            this.ContinueButton.Click += new System.EventHandler(this.ContinueButton_Click);
+            // 
+            // TransferSuccessLabel
+            // 
+            this.TransferSuccessLabel.AutoSize = true;
+            this.TransferSuccessLabel.Location = new System.Drawing.Point(500, 380);
+            this.TransferSuccessLabel.Name = "TransferSuccessLabel";
+            this.TransferSuccessLabel.Size = new System.Drawing.Size(17, 13);
+            this.TransferSuccessLabel.TabIndex = 12;
+            this.TransferSuccessLabel.Text = "Tr";
             // 
             // MainForm
             // 
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-            this.AutoScroll = true;
-            this.AutoSize = true;
-            this.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::Finpro.Properties.Resources.download__2_;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.ClientSize = new System.Drawing.Size(1366, 788);
-            this.Controls.Add(this.MainScreenButton);
+            this.ClientSize = new System.Drawing.Size(942, 523);
+            this.Controls.Add(this.TransferSuccessLabel);
+            this.Controls.Add(this.ContinueButton);
             this.Controls.Add(this.QuitButton);
             this.Controls.Add(this.budgetLabel);
             this.Controls.Add(this.selectedPlayerLabel);
@@ -308,7 +316,6 @@
             this.Controls.Add(this.player3GroupBox);
             this.Controls.Add(this.player2GroupBox);
             this.Controls.Add(this.player1GroupBox);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "MainForm";
             this.Text = "Form1";
             this.player1GroupBox.ResumeLayout(false);
@@ -319,6 +326,7 @@
             this.player3GroupBox.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.transferFeeNumericUpDown)).EndInit();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -347,7 +355,7 @@
         private System.Windows.Forms.Label selectedPlayerLabel;
         private System.Windows.Forms.Label budgetLabel;
         private System.Windows.Forms.Button QuitButton;
-        private System.Windows.Forms.Button MainScreenButton;
+        private System.Windows.Forms.Button ContinueButton;
+        private System.Windows.Forms.Label TransferSuccessLabel;
     }
 }
-
